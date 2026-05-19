@@ -1,0 +1,30 @@
+.image1  {
+   width: 6em !important;
+   height: 6em !important;
+   
+}
+
+/* Assure que la boîte qui contient l'icône reste fixe */
+.image2 {
+    width: 45px;  /* Ajuste la taille selon tes besoins */
+    height: 45px; /* Ajuste la taille selon tes besoins */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Force l'image SVG à s'adapter parfaitement à la boîte sans déborder */
+.image2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+
+.suivi{
+     width: 6em !important;
+   height: 6em !important;
+   
+
+}

@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <title>Cheptel</title>
+</head>
+
+<body>
+
+
+    <div class="row min-vh-100 ">
+
+        <aside class="col-md-2  d-md-flex d-lg-none flex-column align-items-center gap-4 py-5 bg-white shadow-sm ">
+
+            <div class="shadow w-75 d-flex justify-content-center rounded-2 bg-white" style="height: 70px;">
+                <a href="./index.html">
+                    <div class="image2 ">
+                        <img src="image_icon/Images/Icons/dashboard.svg" alt="">
+                    </div>
+                </a>
+            </div>
+            <div class="shadow w-75 d-flex justify-content-center rounded-2 bg-white" style="height: 70px;">
+                <a href="#">
+                    <div class="image2 shadow">
+                        <img src="image_icon/Images/Icons/Carte de la ferme.svg" alt="">
+                    </div>
+                </a>
+            </div>
+
+            <div class="shadow w-75 d-flex justify-content-center rounded-2 bg-white" style="height: 70px;">
+                <a href="./chaptel.html">
+                    <div class="image2 ">
+                        <img src="image_icon/Images/Icons/Cheptel.svg" alt="">
+                    </div>
+                </a>
+            </div>
+            <div class="shadow w-75 d-flex justify-content-center rounded-2 bg-white" style="height: 70px;">
+                <a href="./stockage.html">
+                    <div class="image2 ">
+                        <img src="/image_icon/Images/Icons/Stockage.svg" alt="">
+                    </div>
+                </a>
+            </div>
+            <div class="shadow w-75 d-flex justify-content-center rounded-2 bg-white" style="height: 70px;">
+                <a href="./suivi.html">
+                    <div class="image2 ">
+                        <img src="image_icon/Images/Icons/Suivi du bétail.svg" alt="">
+                    </div>
+                </a>
+            </div>
+            <div class="shadow w-75 d-flex justify-content-center rounded-2 bg-white" style="height: 70px;">
+                <a href="./tache.html">
+                    <div class="image2 ">
+                        <img src="image_icon/Images/Icons/Gestionnaire de Taches.svg" alt="">
+                    </div>
+                </a>
+            </div>
+            <div class="shadow w-75 d-flex justify-content-center rounded-2 bg-white" style="height: 70px;">
+                <a href="./notification.html">
+                    <div class="position-relative">
+                        <span
+                            class="bg-danger text-light rounded-circle px-2 py-1 position-absolute top-0 start-0 translate-middle">
+                            16
+                        </span>
+                        <div class="image2 ">
+                            <img src="image_icon/Images/Icons/Notifications.svg" alt="">
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="dropdown ">
+                <button class="shadow bg-white p-3 dropdown-toggle border-0" type="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    <i class="bi bi-gear-fill fs-4"></i>
+                </button>
+                <ul class="dropdown-menu p-2 shadow-sm border-0">
+                    <li class="dropdown-item d-flex justify-content-between align-items-center">
+                        <div class="d-flex gap-2">
+                            <i class="bi bi-moon-stars-fill"></i>
+                            <i class="bi bi-sun-fill"></i>
+                        </div>
+                        <span class="ms-2">Mode sombre</span>
+                    </li>
+                    <li>
+                        <a class="dropdown-item d-flex align-items-center" href="#">
+                            <i class="bi bi-globe me-2"></i> Langue
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="dropdown ">
+                <button class="shadow bg-white p-3 dropdown-toggle border-0" type="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    <i class="bi bi-person-fill fs-3"></i>
+                </button>
+                <ul class="dropdown-menu p-2 shadow-sm border-0">
+                    <li>
+                        <a class="dropdown-item d-flex align-items-center" href="#">
+                            <i class="bi bi-person-circle me-2"></i> Profil
+                        </a>
+                    </li>
+                    <li>
+                        <a class="dropdown-item d-flex align-items-center" href="./connexion.html">
+                            <i class="bi bi-box-arrow-right me-2"></i> Déconnexion
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+
+        </aside>
+
+        <main class="col-lg-12 col-md-10 p-0 z-2">
+
+            <section class="container-fluid p-0 bg-light py-2 d-lg-block d-none">
+                <div class="d-flex justify-content-between align-items-center px-3">
+
+                    <div class="image-logo mb-4 p-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="100" height="100"
+                            viewBox="0 0 158.8 158.8">
+                            <path
+                                d="m107.2 160.8 1.6-4.7c1.4-3.3 4.4-6.4 7.4-7.9 1.5-.7 2-.8 4.2-.8 3.1 0 4.4.5 6.7 2.7l1.6 1.5h3.3c3.3 0 3.4 0 5.1-.9 6.6-3.3 8.6-11.5 4.5-18.4-1-1.6-4.4-5.1-4.2-4.2l.9 2.9c.5 2 .6 2.7.6 5-.2 4.5-1.5 6.3-4.5 6.3q-3.7.1-4.2-4.3-.5-4.1-3.6-4-1.7 0-3.4 3.1-.6 1.4-1.8 2.1c-1 .7-1.3.8-3.1.8s-2.2-.1-3.2-.8a5 5 0 0 1-2.1-4.1c0-1.3.2-1.8 1-3.2 1.3-2.2 1.4-2.8 1-4q-.3-2-4.4-3.4c-2.2-.8-4.5-2-4.5-2.4l1-.4q1.8-.3 3.3-1.6c.7-.5 1-.6 6.6-.8 8.5-.2 13 .4 17.6 2.5a23 23 0 0 1 11.8 12.5c.7 2 1 6.8.5 9-.4 2-1.8 4.8-3.2 6.5s-4 3.6-6.3 4.5-6 1.1-8.3.6l-1.6-.3-1.1 1a16 16 0 0 1-6 3.6c-1 .2-4 .7-6.7 1zm-25.5-5.4a32 32 0 0 1-11-18c-.8-3-1-9.7-.6-13 .7-5.2 2.8-11.6 5.4-16.3 1.4-2.6 1.7-3 2.6-3q2.3 0 4.4-2 1.3-1.2 1.4-1.5l-2.5.5c-4.2 1.2-6.6.6-9.8-2.7-1-1-1.7-2-1.7-2.1 0-.5 2-1.9 3.5-2.3q3-1 6.5.6c2.3 1 3.6 1.2 5.1.8q2.3-.3-.4-1.1c-3-1.1-5-4-5-7.1s1.7-6.1 4.3-7.8c.9-.5 3.2-1.3 3.2-1l-1 1.9c-1 2-1.5 4.4-1.3 5.7.3 1.2 1.3 3 2 3.3s1 .2 2.7-.3c2.6-.9 6-1 8.1-.2.8.3 1.8.5 2.1.5 1.6 0 4.4-2.4 5-4.4.4-1.2.4-3.4.1-5q-.4-1.4.3-.8.6.3 1.3 1.5c3 4.6 1.6 10.2-3 12.5l-1.2.6a35 35 0 0 0 2.8 4.6V96l1.3-.6c1.9-1 5-1 6.8 0q1.3.7 1.8 1.3c.5.5.5.6.1 1.1a16 16 0 0 1-4.1 4c-1 .5-1.6.6-3.5.6h-2.2l.4 2c.7 2.6.7 2.6-.3 1.7s-1.4-1.6-2.7-5.4c-1.8-5.3-3.3-7.6-5.3-8.5-1.8-.8-7.3-.6-8.7.3-.4.3-.2.5 3.3 3 3 2 4 3.1 6.1 7.3 3 5.6 4.7 6.8 10 7 3.1.2 3.6.4 3.7 1.7q.2 2.9-.7 4.7c-1 2.2-2.5 2.8-7.3 3.2-7.4.7-14.6-1.4-18.6-5.4-1.4-1.5-1.8-1.7-2.4-1.5q-.7 0-.7.4c0 .6 2 3 3.3 4.4l1.5 1.4-1.3 1.5a28 28 0 0 0-6.4 25c.7 2.5 2.7 6.9 4.2 8.8 1 1.2 1 1.4.6 2q-.3.4-.6.5zm25.6-40.7q.5-.8-.9-1-1.2-.1-1.3-1.1-.2-1.1-1-.8c-.4.4-.5 1.4 0 2.1.5 1 2.4 1.5 3.2.8m-19 38.8c-5-2.6-6.5-13.5-3.1-22l2-4c1.2-2 4.3-5.5 5.2-6 .3-.1 6.5.4 6.7.6l.5 1.7q.5 2 4.2 8.6c2.3 4.3 2.4 8.4 0 10.7-1.2 1.4-2.3 1.7-5 1.8q-3.2 0-3.8 1.3c-.2.4-.5 1.7-.7 3-.3 3-.8 3.7-2.3 4.4s-2.2.6-3.6-.1"
+                                style="fill:#66BA44;stroke-width:.264583" transform="translate(-29.1 -40.9)" />
+                        </svg>
+
+                        <!-- <img src="./Icons/favico.svg" alt=""> -->
+                    </div>
+
+                    <div class="py-3">
+                        <h1>Bienvenue, Mallam!</h1>
+                    </div>
+
+                    <div class="d-flex justify-content-center gap-3 p-4">
+
+                        <div class="dropdown" data-bs-display="static">
+                            <button class="btn  p-2 dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <i class="bi bi-gear-fill fs-3"></i> Paramètres
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-start p-2 shadow-sm boder-0">
+                                <li class="dropdown-item d-flex justify-content-between align-items-center">
+                                    <div class="d-flex gap-2">
+                                        <i class="bi bi-moon-stars-fill text-black fw-bold "></i> /
+                                        <i class="bi bi-sun-fill fw-bold "></i>
+                                    </div>
+                                    <span class="ms-2">Mode Sombre</span>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        <i class="bi bi-globe me-2"></i>Langue
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="dropdown" data-bs-display="static">
+                            <button class="btn  p-2 dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <i class="bi bi-person-fill fs-3"></i> Compte
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-start p-2 shadow-sm boder-0">
+                                <li class="dropdown-item d-flex justify-content-between align-items-center">
+
+                                    <span class="ms-2">Profil</span>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./connexion.html">
+                                        Deconnecter
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+             <section class="container-fluid p-0 bg-light py-5 d-none d-lg-block">
+                <div class="row px-3">
+
+                    <div class="col">
+                        <a class="text-decoration-none text-black" href="./index.html">
+                            <div
+                                class="d-flex justify-content-center align-items-center flex-column shadow-sm rounded-2 bg-white">
+                                <div>
+                                    <img class="image1" src="image_icon/Images/Icons/dashboard.svg" alt="">
+                                </div>
+                                <h6 class="fw-bold text-nowrap">Tableau de bord</h6>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a class="text-decoration-none text-black" href="carte.html">
+                            <div
+                                class="d-flex justify-content-center align-items-center flex-column shadow-sm rounded-2 bg-white">
+                                <div>
+                                    <img class="image1" src="image_icon/Images/Icons/Carte de la ferme.svg" alt="">
+                                </div>
+                                <h6 class="fw-bold">Carte</h6>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a class="text-decoration-none text-black" href="cheptel.html">
+                            <div
+                                class="d-flex justify-content-center align-items-center flex-column shadow-sm rounded-2 bg-white">
+                                <div>
+                                    <img class="image1" src="image_icon/Images/Icons/Cheptel.svg" alt="">
+                                </div>
+                                <h6 class="fw-bold">Cheptel</h6>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a class="text-decoration-none text-black" href="stok.html">
+                            <div
+                                class="d-flex justify-content-center align-items-center flex-column shadow-sm rounded-2 bg-white">
+                                <div>
+                                    <img class="image1" src="image_icon/Images/Icons/Stockage.svg" alt="">
+                                </div>
+                                <h6 class="fw-bold">Stockage</h6>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a class="text-decoration-none text-black" href="suivi.html">
+                            <div
+                                class="d-flex justify-content-center align-items-center flex-column shadow-sm rounded-2 bg-white">
+                                <div>
+                                    <img class="image1" src="image_icon/Images/Icons/Suivi du bétail.svg" alt="">
+                                </div>
+                                <h6 class="fw-bold">Suivi</h6>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a class="text-decoration-none text-black" href="tache.html">
+                            <div
+                                class="d-flex justify-content-center align-items-center flex-column shadow-sm rounded-2 bg-white">
+                                <div>
+                                    <img class="image1" src="image_icon/Images/Icons/dashboard.svg" alt="">
+                                </div>
+                                <h6 class="fw-bold">Taches</h6>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a class="text-decoration-none text-black" href="./not.html">
+                            <div
+                                class="d-flex justify-content-center align-items-center flex-column shadow-sm rounded-2 bg-white position-relative">
+                                <span
+                                    class="bg-danger text-light rounded-circle px-2 py-1 position-absolute top-0 start-0 translate-middle">
+                                    16
+                                </span>
+                                <div>
+                                    <img class="image1" src="image_icon/Images/Icons/Notifications.svg" alt="">
+                                </div>
+                                <h6 class="fw-bold">Notifications</h6>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </section>
+
+
+
+            <section class="container-fluid p-0" style="background-color: #d2d2d2ec;">
+                <section class="container-fluid p-0">
+                      <div class="container d-flex align-items-center gap-3 py-4 ">
+                        <div class="bg-white d-inline-block p-2 rounded">
+                            <img src="image_icon/Images/Icons/Stockage.svg" alt="" class="suivi">
+                        </div>
+                        <h3 class="">Stockage</h3>
+                    </div>
+                    <div class="container-fluid">
+                        <div class="row g-4">
+
+                            <div class="col-12 col-lg-4 ">
+                                <div class="bg-white shadow-sm rounded-2 p-3 py-">
+
+                                    <h5 class="fw-semibold mb-2">hangar de stockage Nord</h5>
+
+                                    <div class="d-flex justify-content-between gap-3">
+
+                                        <div style="width: 50%;">
+                                            <small class="text-muted">Caméra de surveillance</small>
+
+                                            <img src="/image_icon/Images/Storage-1.jpg"
+                                                class="img-fluid  my-2 w-100" alt="hangar">
+
+                                            <small class="text-muted d-block">
+                                                Dernière mise à jour : 8 Dec @10:32
+                                            </small>
+                                        </div>
+
+                                        <div class="flex-grow-1 bg-white py-5">
+                                            <h5 class="text-start mb-2">Hangar</h5>
+
+                                            <div class=" shadow rounded-2 p-3 ">
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Status</span>
+                                                    <span>Status</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Condition</span>
+                                                    <span>Condition</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Power</span>
+                                                    <span>Power</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Door</span>
+                                                    <span>Door</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Temperature</span>
+                                                    <span>Temperature</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Humidity</span>
+                                                    <span>Humidity</span>
+
+                                                </div>
+                                                  
+                                                   
+                                               
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 ">
+                                <div class="bg-white shadow-sm rounded-2 p-3 py-">
+
+                                    <h5 class="fw-semibold mb-2">hangar de stockage Ouest</h5>
+
+                                    <div class="d-flex justify-content-between gap-3">
+
+                                        <div style="width: 50%;">
+                                            <small class="text-muted">Caméra de surveillance</small>
+
+                                            <img src="/image_icon/Images/Storage-2.jpg"
+                                                class="img-fluid  my-2 w-100" alt="hangar">
+
+                                            <small class="text-muted d-block">
+                                                Dernière mise à jour : 8 Dec @10:32
+                                            </small>
+                                        </div>
+
+                                        <div class="flex-grow-1 bg-white py-5">
+                                            <h5 class="text-start mb-2">Chambre froid</h5>
+
+                                            <div class=" shadow rounded-2 p-3 ">
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Status</span>
+                                                    <span>Status</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Condition</span>
+                                                    <span>Condition</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Power</span>
+                                                    <span>Power</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Door</span>
+                                                    <span>Door</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Temperature</span>
+                                                    <span>Temperature</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Humidity</span>
+                                                    <span>Humidity</span>
+
+                                                </div>
+                                                  
+                                                   
+                                               
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 ">
+                                <div class="bg-white shadow-sm rounded-2 p-3 py-">
+
+                                    <h5 class="fw-semibold mb-2">hangar de stockage Sud </h5>
+
+                                    <div class="d-flex justify-content-between gap-3">
+
+                                        <div style="width: 50%;">
+                                            <small class="text-muted">Caméra de surveillance</small>
+
+                                            <img src="/image_icon/Images/Storage-3.jpg"
+                                                class="img-fluid  my-2 w-100" alt="hangar">
+
+                                            <small class="text-muted d-block">
+                                                Dernière mise à jour : 8 Dec @10:32
+                                            </small>
+                                        </div>
+
+                                        <div class="flex-grow-1 bg-white py-5">
+                                            <h5 class="text-start mb-2">Hangar</h5>
+
+                                            <div class=" shadow rounded-2 p-3 ">
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Status</span>
+                                                    <span>Status</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Condition</span>
+                                                    <span>Condition</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Power</span>
+                                                    <span>Power</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Door</span>
+                                                    <span>Door</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Temperature</span>
+                                                    <span>Temperature</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Humidity</span>
+                                                    <span>Humidity</span>
+
+                                                </div>
+                                                  
+                                                   
+                                               
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 ">
+                                <div class="bg-white shadow-sm rounded-2 p-3 py-">
+
+                                    <h5 class="fw-semibold mb-2">hangar de stockage sud</h5>
+
+                                    <div class="d-flex justify-content-between gap-3">
+
+                                        <div style="width: 50%;">
+                                            <small class="text-muted">Caméra de surveillance</small>
+
+                                            <img src="/image_icon/Images/Storage-5.jpg"
+                                                class="img-fluid  my-2 w-100" alt="hangar">
+
+                                            <small class="text-muted d-block">
+                                                Dernière mise à jour : 8 Dec @10:32
+                                            </small>
+                                        </div>
+
+                                        <div class="flex-grow-1 bg-white py-5">
+                                            <h5 class="text-start mb-2">Hangar</h5>
+
+                                            <div class=" shadow rounded-2 p-3 ">
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Status</span>
+                                                    <span>Status</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Condition</span>
+                                                    <span>Condition</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Power</span>
+                                                    <span>Power</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Door</span>
+                                                    <span>Door</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Temperature</span>
+                                                    <span>Temperature</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Humidity</span>
+                                                    <span>Humidity</span>
+
+                                                </div>
+                                                  
+                                                   
+                                               
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 ">
+                                <div class="bg-white shadow-sm rounded-2 p-3 py-">
+
+                                    <h5 class="fw-semibold mb-2">hangar de stockage Sud</h5>
+
+                                    <div class="d-flex justify-content-between gap-3">
+
+                                        <div style="width: 50%;">
+                                            <small class="text-muted">Caméra de surveillance</small>
+
+                                            <img src="/image_icon/Images/Storage-5.jpg"
+                                                class="img-fluid  my-2 w-100" alt="hangar">
+
+                                            <small class="text-muted d-block">
+                                                Dernière mise à jour : 8 Dec @10:32
+                                            </small>
+                                        </div>
+
+                                        <div class="flex-grow-1 bg-white py-5">
+                                            <h5 class="text-start mb-2">Hangar</h5>
+
+                                            <div class=" shadow rounded-2 p-3 ">
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Status</span>
+                                                    <span>Status</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Condition</span>
+                                                    <span>Condition</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Power</span>
+                                                    <span>Power</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Door</span>
+                                                    <span>Door</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Temperature</span>
+                                                    <span>Temperature</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Humidity</span>
+                                                    <span>Humidity</span>
+
+                                                </div>
+                                                  
+                                                   
+                                               
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 ">
+                                <div class="bg-white shadow-sm rounded-2 p-3 py-">
+
+                                    <h5 class="fw-semibold mb-2">hangar de stockage Sud</h5>
+
+                                    <div class="d-flex justify-content-between gap-3">
+                                        <div style="width: 50%;">
+                                            <small class="text-muted">Caméra de surveillance</small>
+
+                                            <img src="/image_icon/Images/Storage-6.jpg"
+                                                class="img-fluid  my-2 w-100" alt="hangar">
+
+                                            <small class="text-muted d-block">
+                                                Dernière mise à jour : 8 Dec @10:32
+                                            </small>
+                                        </div>
+
+                                        <div class="flex-grow-1 bg-white py-5">
+                                            <h5 class="text-start mb-2">Hangar</h5>
+
+                                            <div class=" shadow rounded-2 p-3 ">
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Status</span>
+                                                    <span>Status</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Condition</span>
+                                                    <span>Condition</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Power</span>
+                                                    <span>Power</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Door</span>
+                                                    <span>Door</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Temperature</span>
+                                                    <span>Temperature</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Humidity</span>
+                                                    <span>Humidity</span>
+
+                                                </div>
+                                                  
+                                                   
+                                               
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-4 ">
+                                <div class="bg-white shadow-sm rounded-2 p-3 py-">
+
+                                    <h5 class="fw-semibold mb-2">hangar de stockage Sud</h5>
+
+                                    <div class="d-flex justify-content-between gap-3">
+
+                                        <div style="width: 50%;">
+                                            <small class="text-muted">Caméra de surveillance</small>
+
+                                            <img src="/image_icon/Images/Storage-7.jpg"
+                                                class="img-fluid  my-2 w-100" alt="hangar">
+
+                                            <small class="text-muted d-block">
+                                                Dernière mise à jour : 8 Dec @10:32
+                                            </small>
+                                        </div>
+
+                                        <div class="flex-grow-1 bg-white py-5">
+                                            <h5 class="text-start mb-2">Hangar</h5>
+
+                                            <div class=" shadow rounded-2 p-3 ">
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Status</span>
+                                                    <span>Status</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Condition</span>
+                                                    <span>Condition</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Power</span>
+                                                    <span>Power</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Door</span>
+                                                    <span>Door</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Temperature</span>
+                                                    <span>Temperature</span>
+
+                                                </div>
+                                                <div class="d-flex justify-content-between">
+                                                    <span class="fw-bold">Humidity</span>
+                                                    <span>Humidity</span>
+
+                                                </div>
+                                                  
+                                                   
+                                               
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+
+                </section>
+
+
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
