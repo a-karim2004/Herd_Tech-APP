@@ -8,6 +8,7 @@
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
+    
     <title>Cheptel</title>
 </head>
 
@@ -572,12 +573,13 @@
                 </div>
 
                 <div class="modal-body">
-
-                    <div class="outlined-input">
-                        <input type="text" id="tagInput" list="tags" required placeholder=" ">
-                        <label for="tagInput">Veuillez entrer le TAG du nouveau traqueur</label>
-                    </div>
-
+                        <div class="form-floating mb-3">
+                        <!-- 1. L'input -->
+                        <input type="text" class="form-control" id="monIdRfid" placeholder="RFID-123">
+                        
+                        <!-- 2. Le label (doit être après l'input) -->
+                        <label for="monIdRfid">Entrez l'ID du traqueur</label>
+                </div>
                     <datalist id="tags">
                         <option value="TAG_yoyo">
 
@@ -596,7 +598,8 @@
 
 
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    <script 
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
 </body>
