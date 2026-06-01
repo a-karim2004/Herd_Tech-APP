@@ -572,20 +572,19 @@
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
 
-                <div class="modal-body">
-                        <div class="form-floating mb-3">
-                        <!-- 1. L'input -->
-                        <input type="text" class="form-control" id="monIdRfid" placeholder="RFID-123">
-                        
-                        <!-- 2. Le label (doit être après l'input) -->
-                        <label for="monIdRfid">Entrez l'ID du traqueur</label>
+               <div class="modal-body">
+                <div class="outlined-input">
+                    
+                    <input type="text" id="monIdRfid" list="tags" placeholder=" ">
+                    
+                    <label for="monIdRfid">Entrez l'ID du traqueur</label>
+                    
                 </div>
-                    <datalist id="tags">
-                        <option value="TAG_yoyo">
 
-                    </datalist>
-
-                </div>
+                <datalist id="tags">
+                    <option value="TAG_yoyo">
+                </datalist>
+            </div>
 
                 <div class="modal-footer" style="background-color: #D1D1D1;">
                     <button type="button" class="btn btn-secondary text-black" data-bs-dismiss="modal">Annuler</button>
